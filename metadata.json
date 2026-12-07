@@ -1,0 +1,6 @@
+{
+  "name": "Executive Travel & Logistics Hub",
+  "description": "Automated executive travel and logistics triage powered by Gmail, Google Sheets, and Gemini multimodal PDF analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
